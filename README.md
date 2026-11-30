@@ -97,8 +97,8 @@ generic-library-catalog/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/TorunT/generic-library-catalog.git
-cd generic-library-catalog
+git clone https://github.com/TorunT/LibraryCatalog.java.git
+cd LibraryCatalog.java
 
 # 2. Compile
 javac LibraryCatalog.java
